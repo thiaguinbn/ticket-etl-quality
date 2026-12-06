@@ -1,0 +1,11 @@
+ticket_id,opened_at,channel,status,resolution_minutes
+T001,2026-12-01T09:00:00-03:00,whatsapp,closed,30
+T002,2026-12-01T09:10:00-03:00,CHAT,open,
+T003,2026-12-01T09:20:00-03:00,email,closed,120
+T001,2026-12-01T12:00:00Z,whatsapp,closed,30
+T004,2026-12-01T09:30:00-03:00,telefone,open,
+T005,2026-12-01T09:40:00-03:00,chat,closed,-5
+T006,2026-12-01T09:50:00,chat,open,
+T003,2026-12-01T09:20:00-03:00,email,closed,999
+T007,2026-12-01T10:00:00-03:00,whatsapp,closed,0
+T008,2026-12-01T10:10:00-03:00,email,open,

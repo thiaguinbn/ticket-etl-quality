@@ -1,0 +1,150 @@
+{
+  "first_run": {
+    "source_sha256": "1bcd35ad43665311ca4a318fe9083df1f28bd1be2f78c4f2b237c5b925ec7a51",
+    "input_rows": 10,
+    "inserted": 5,
+    "skipped_identical": 1,
+    "rejected": 4,
+    "stored_tickets": 5,
+    "channels": [
+      {
+        "channel": "chat",
+        "tickets": 1,
+        "closed": 0,
+        "avg_resolution_minutes": null
+      },
+      {
+        "channel": "email",
+        "tickets": 2,
+        "closed": 1,
+        "avg_resolution_minutes": 120.0
+      },
+      {
+        "channel": "whatsapp",
+        "tickets": 2,
+        "closed": 2,
+        "avg_resolution_minutes": 15.0
+      }
+    ],
+    "quarantine": [
+      {
+        "source_line_end": 6,
+        "reason": "channel deve ser email, chat ou whatsapp",
+        "row": {
+          "ticket_id": "T004",
+          "opened_at": "2026-12-01T09:30:00-03:00",
+          "channel": "telefone",
+          "status": "open",
+          "resolution_minutes": ""
+        }
+      },
+      {
+        "source_line_end": 7,
+        "reason": "Ticket fechado exige minutos inteiros não negativos",
+        "row": {
+          "ticket_id": "T005",
+          "opened_at": "2026-12-01T09:40:00-03:00",
+          "channel": "chat",
+          "status": "closed",
+          "resolution_minutes": "-5"
+        }
+      },
+      {
+        "source_line_end": 8,
+        "reason": "opened_at precisa de fuso horário",
+        "row": {
+          "ticket_id": "T006",
+          "opened_at": "2026-12-01T09:50:00",
+          "channel": "chat",
+          "status": "open",
+          "resolution_minutes": ""
+        }
+      },
+      {
+        "source_line_end": 9,
+        "reason": "ticket_id existente com conteúdo diferente",
+        "row": {
+          "ticket_id": "T003",
+          "opened_at": "2026-12-01T09:20:00-03:00",
+          "channel": "email",
+          "status": "closed",
+          "resolution_minutes": "999"
+        }
+      }
+    ]
+  },
+  "replay": {
+    "source_sha256": "1bcd35ad43665311ca4a318fe9083df1f28bd1be2f78c4f2b237c5b925ec7a51",
+    "input_rows": 10,
+    "inserted": 0,
+    "skipped_identical": 6,
+    "rejected": 4,
+    "stored_tickets": 5,
+    "channels": [
+      {
+        "channel": "chat",
+        "tickets": 1,
+        "closed": 0,
+        "avg_resolution_minutes": null
+      },
+      {
+        "channel": "email",
+        "tickets": 2,
+        "closed": 1,
+        "avg_resolution_minutes": 120.0
+      },
+      {
+        "channel": "whatsapp",
+        "tickets": 2,
+        "closed": 2,
+        "avg_resolution_minutes": 15.0
+      }
+    ],
+    "quarantine": [
+      {
+        "source_line_end": 6,
+        "reason": "channel deve ser email, chat ou whatsapp",
+        "row": {
+          "ticket_id": "T004",
+          "opened_at": "2026-12-01T09:30:00-03:00",
+          "channel": "telefone",
+          "status": "open",
+          "resolution_minutes": ""
+        }
+      },
+      {
+        "source_line_end": 7,
+        "reason": "Ticket fechado exige minutos inteiros não negativos",
+        "row": {
+          "ticket_id": "T005",
+          "opened_at": "2026-12-01T09:40:00-03:00",
+          "channel": "chat",
+          "status": "closed",
+          "resolution_minutes": "-5"
+        }
+      },
+      {
+        "source_line_end": 8,
+        "reason": "opened_at precisa de fuso horário",
+        "row": {
+          "ticket_id": "T006",
+          "opened_at": "2026-12-01T09:50:00",
+          "channel": "chat",
+          "status": "open",
+          "resolution_minutes": ""
+        }
+      },
+      {
+        "source_line_end": 9,
+        "reason": "ticket_id existente com conteúdo diferente",
+        "row": {
+          "ticket_id": "T003",
+          "opened_at": "2026-12-01T09:20:00-03:00",
+          "channel": "email",
+          "status": "closed",
+          "resolution_minutes": "999"
+        }
+      }
+    ]
+  }
+}
